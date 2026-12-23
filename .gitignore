@@ -1,0 +1,8 @@
+# Unpublished research material: never pushed
+private/
+*.docx
+# Data and environments
+data/
+.venv/
+__pycache__/
+.DS_Store
